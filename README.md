@@ -28,4 +28,3 @@ No runtime stochastic number generation is required.
 
 ---
 
-## Repository Structure
